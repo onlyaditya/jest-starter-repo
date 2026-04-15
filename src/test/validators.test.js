@@ -1,4 +1,4 @@
-const { isValidEmail, isStrongPassword, isNonEmptyString } = require('../utils/validators')
+const { isValidEmail, isStrongPassword, isNonEmptyString } = require('../utils/validators');
 
 describe('Email Validation', () => {
     test('Valid Email should return true', () => {
